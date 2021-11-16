@@ -3,4 +3,4 @@
 ## Introduction
 In this section we provide a quick introduction to lvmpwi
 
-[[Create a pointing model | pointing_model]]
+[[Create a pointing model | Create-a-pointing-model]]
